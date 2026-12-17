@@ -1,0 +1,8 @@
+name = "lab5-cart-api"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "lab5-cart"
+database_id = "d8c38c2c-4bb4-47d0-96f2-cbb5eaee0df8"
