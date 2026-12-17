@@ -8,7 +8,7 @@ Each lab isolates one concept from the course, builds it on the same small shop 
 |---|---|---|---|
 | 4 | Micro-frontends vs a single front end | [uxbyissa/lab4-micro-frontends](https://github.com/uxbyissa/lab4-micro-frontends) (own repository) | done |
 | 8 | Timeouts, retries and fallback | [`lab8/`](lab8/) | done |
-| 5 | Serverless API (cold vs warm start) | `lab5/` | next |
+| 5 | Serverless API (cold vs warm start) | [`lab5/`](lab5/) | done |
 | 3 | CDN and edge vs a single server | `lab3/` | next |
 | 1 | HTTP/2 vs HTTP/3 | `lab1/` | next |
 

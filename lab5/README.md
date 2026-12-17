@@ -32,6 +32,8 @@ Open the API's `/ping` page, then paste [`measure/browser-measure.js`](measure/b
 
 Results: [`results/lab5-summary.md`](results/lab5-summary.md), raw data in `results/`.
 
+Forced cold starts: edit any line in the dashboard editor and deploy; the next request is the first one of a new isolate (`x-cold: true`). Read its Resource Timing entry to split connection setup from TTFB.
+
 ## Deploy your own
 
 ```bash

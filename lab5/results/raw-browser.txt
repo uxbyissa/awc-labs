@@ -47,3 +47,14 @@ warm:29,0,20,false,9,h3
 warm:105,0,98,false,10,h3
 warm:49,0,43,false,11,h3
 warm:95,0,89,false,12,h3
+deploy3:258,32,70,true,1,h3
+deploy3:329,0,323,false,2,h3
+deploy3:102,0,97,false,3,h3
+deploy3:49,0,43,false,4,h3
+deploy3:37,0,30,false,5,h3
+# deploy 4, measured on /cart (D1 query) instead of /ping
+deploy4cart:199,10,182,true,1,h3
+deploy4cart:164,0,158,false,2,h3
+deploy4cart:204,0,198,false,3,h3
+deploy4cart:167,0,162,false,4,h3
+deploy4cart:170,0,163,false,5,h3
