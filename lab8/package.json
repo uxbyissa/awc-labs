@@ -1,0 +1,9 @@
+{
+  "name": "lab8-timeouts-retries-fallback",
+  "private": true,
+  "type": "module",
+  "description": "Lab 8: client-side fault tolerance (timeout, retry, fallback) against an endpoint that fails ~30% of the time.",
+  "scripts": { "start": "node server/server.mjs", "measure": "node measure/run.mjs --runs=5" },
+  "devDependencies": { "playwright": "1.65.1" },
+  "engines": { "node": ">=20" }
+}

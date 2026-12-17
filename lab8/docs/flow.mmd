@@ -1,0 +1,10 @@
+flowchart LR
+  A([request]) --> O{navigator.onLine?}
+  O -- no --> F
+  O -- yes --> T["fetch with AbortController<br/>timeout 2 s"]
+  T -- "200 OK" --> S["save to localStorage<br/>show live data"]
+  T -- "HTTP 500 or timeout" --> R{attempts left?<br/>max 3 retries}
+  R -- yes --> W["wait 200 · 400 · 800 ms<br/>+ jitter"] --> T
+  R -- no --> F{last good result<br/>in localStorage?}
+  F -- yes --> FB["show it, marked<br/>'last saved data'"]
+  F -- no --> E["show error"]

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab 8 – Timeouts, retries and fallback</title>
+<style>
+:root{--ink:#14171c;--mute:#5b6270;--line:#e3e6eb;--ok:#127a43;--fb:#8a5a00;--bad:#b3261e;--p:#7c3aed}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 Arial,Helvetica,sans-serif;color:var(--ink);background:#f3f4f6}
+header{background:#fff;border-bottom:1px solid var(--line);padding:14px 24px;display:flex;justify-content:space-between;align-items:center}
+main{max-width:1000px;margin:0 auto;padding:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+h1{font-size:20px;margin:0}h2{font-size:16px;margin:0 0 10px}
+button{font:inherit;border:0;border-radius:8px;padding:10px 16px;cursor:pointer;background:var(--ink);color:#fff;margin:4px 6px 4px 0}
+button.p{background:var(--p)}button:disabled{opacity:.5;cursor:default}
+.grid{display:grid;grid-template-columns:repeat(20,1fr);gap:4px;margin:8px 0}
+.cell{height:28px;border-radius:5px;background:#e5e7eb;display:grid;place-items:center;font-size:11px;color:#fff}
+.ok{background:var(--ok)}.fallback{background:var(--fb)}.none{background:var(--bad)}.slow{outline:3px solid #ffb400}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}
+.products{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.prod{border:1px solid var(--line);border-radius:8px;padding:10px}.badge{font-size:12px;padding:2px 8px;border-radius:99px;color:#fff}
+small{color:var(--mute)}
+</style>
+</head>
+<body>
+<header><h1>MFE Shop · Lab 8</h1><small>GET /api/products fails ~30% (HTTP 500 or 5 s delay)</small></header>
+<main>
+  <div class="card">
+    <h2>Send 20 requests</h2>
+    <button id="naive">Without protection</button>
+    <button id="prot" class="p">With timeout + retry + fallback</button>
+    <small>Timeout 2 s · up to 3 retries (backoff 200, 400, 800 ms) · fallback = last successful result. For the offline test, set DevTools → Network → Offline.</small>
+    <div id="runs"></div>
+  </div>
+  <div class="card">
+    <h2>Products <span id="src"></span></h2>
+    <div class="products" id="products"><small>No data yet.</small></div>
+  </div>
+</main>
+<script type="module">
+import { naiveFetch, resilientFetch } from './resilient-fetch.js';
+const API = window.LAB8_API || '/api/products';
+const $ = (id) => document.getElementById(id);
+function showProducts(r) {
+  if (!r.ok) { $('src').innerHTML = '<span class="badge" style="background:var(--bad)">failed: ' + r.error + '</span>'; return; }
+  $('src').innerHTML = r.source === 'fallback'
+    ? `<span class="badge" style="background:var(--fb)">last saved data, ${new Date(r.cachedAt).toLocaleTimeString()}</span>`
+    : '<span class="badge" style="background:var(--ok)">live</span>';
+  $('products').innerHTML = r.data.products.map((p) => `<div class="prod"><b>${p.name}</b><br>$${p.price.toFixed(2)}</div>`).join('');
+}
+async function runBatch(mode, n = 20) {
+  const box = document.createElement('div'); box.className = 'card';
+  box.innerHTML = `<b>${({ naive: 'Without protection', protected: 'With protection', 'protected-v1': 'With protection (v1, no offline shortcut)' })[mode]}${navigator.onLine ? '' : ' · offline'}</b><div class="grid"></div><div class="sum"></div>`;
+  $('runs').prepend(box);
+  const grid = box.querySelector('.grid');
+  const cells = Array.from({ length: n }, (_, i) => { const c = document.createElement('div'); c.className = 'cell'; c.textContent = i + 1; grid.append(c); return c; });
+  const out = [];
+  const t0 = performance.now();
+  for (let i = 0; i < n; i++) {
+    const r = mode === 'naive' ? await naiveFetch(API) : await resilientFetch(API, { offlineShortcut: mode !== 'protected-v1' });
+    out.push(r);
+    cells[i].className = 'cell ' + r.source + (r.ms > 2500 ? ' slow' : '');
+    cells[i].title = `${r.source} · ${Math.round(r.ms)} ms · ${r.attempts} attempt(s)${r.error ? ' · ' + r.error : ''}`;
+    showProducts(r);
+  }
+  const total = performance.now() - t0;
+  const c = (s) => out.filter((r) => r.source === s).length;
+  const shown = out.filter((r) => r.ok).length;
+  box.querySelector('.sum').innerHTML = `<table><tr><th>Fresh</th><th>Fallback</th><th>Failed</th><th>User saw data</th><th>Attempts (server load)</th><th>Total time</th></tr>
+    <tr><td>${c('network')}</td><td>${c('fallback')}</td><td>${c('none')}</td><td>${shown}/${n}</td><td>${out.reduce((a, r) => a + r.attempts, 0)}</td><td>${(total / 1000).toFixed(1)} s</td></tr></table>`;
+  return { mode, n, results: out.map(({ data, ...r }) => r), totalMs: total };
+}
+window.runBatch = runBatch;
+$('naive').onclick = () => runBatch('naive');
+$('prot').onclick = () => runBatch('protected');
+</script>
+</body>
+</html>

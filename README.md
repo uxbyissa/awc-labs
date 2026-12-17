@@ -1,0 +1,20 @@
+# Advanced Web Computing – Labs
+
+WDMM6302, Islamic University of Gaza · Issa Barhoom (120264104)
+
+Each lab isolates one concept from the course, builds it on the same small shop used in my research, measures it, and explains the result.
+
+| Lab | Concept | Folder | Status |
+|---|---|---|---|
+| 4 | Micro-frontends vs a single front end | [uxbyissa/lab4-micro-frontends](https://github.com/uxbyissa/lab4-micro-frontends) (own repository) | done |
+| 8 | Timeouts, retries and fallback | [`lab8/`](lab8/) | done |
+| 5 | Serverless API (cold vs warm start) | `lab5/` | next |
+| 3 | CDN and edge vs a single server | `lab3/` | next |
+| 1 | HTTP/2 vs HTTP/3 | `lab1/` | next |
+
+Research repository: [uxbyissa/microfrontend-ux-consistency](https://github.com/uxbyissa/microfrontend-ux-consistency).
+Live demo of the research experiment: <https://uxbyissa.github.io/mfe-ux-lab/>.
+
+## AI assistance
+
+The code and measurement scripts were written by a Claude Code session under my supervision. I defined each question, the comparison and the rules, approved every step, and checked the results. The analysis and the reports are mine.

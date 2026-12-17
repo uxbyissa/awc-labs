@@ -1,0 +1,14 @@
+mode,seed,offline,fresh,fallback,failed,shown,attempts,serverRequests,serverErrors,serverSlow,over2500ms,p50,p95,max,totalS
+naive,1,false,18,0,2,18,20,20,2,4,4,67,5009,5010,21
+protected,1,false,20,0,0,20,33,33,4,9,3,94,4758,5641,24.4
+naive,2,false,16,0,4,16,20,20,4,3,3,54,5007,5009,16
+protected,2,false,20,0,0,20,30,30,6,4,1,86,2339,3676,12.7
+naive,3,false,17,0,3,17,20,20,3,3,3,63,5007,5008,16
+protected,3,false,20,0,0,20,27,27,4,3,0,76,2297,2300,9.3
+naive,4,false,18,0,2,18,20,20,2,2,2,63,5006,5010,11.1
+protected,4,false,20,0,0,20,25,25,3,2,1,68,364,5598,7.4
+naive,5,false,17,0,3,17,20,20,3,5,5,78,5010,5011,25.9
+protected,5,false,20,0,0,20,30,30,4,6,3,82,2808,2816,16.5
+naive,1,true,0,0,20,0,20,0,0,0,0,2,5,5,0
+protected-v1,1,true,0,20,0,20,80,0,0,0,0,1535,1634,1668,31.1
+protected,1,true,0,20,0,20,0,0,0,0,0,0,0,0,0
