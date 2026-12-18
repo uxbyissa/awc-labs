@@ -1,0 +1,30 @@
+# Lab 1: HTTP/2 vs HTTP/3. Run from the repo root:
+#   caddy run --config lab1/server/Caddyfile
+# Both sites: static files, SPA fallback, Caddy's internal CA (tls internal).
+# h1, h2 and h3 stay enabled (Caddy default); UDP on the same port serves HTTP/3.
+{
+	# no admin endpoint needed; keeps port 2019 free
+	admin off
+	# do not try to install the internal root CA into the system trust store (needs sudo)
+	skip_install_trust
+	# no HTTP->HTTPS redirect listener on :80 (would need root); HTTPS is unchanged
+	auto_https disable_redirects
+}
+
+(site) {
+	file_server
+	try_files {path} /index.html
+	header x-served-by caddy
+	tls internal
+	encode gzip
+}
+
+https://localhost:8443 {
+	root * lab1/sites/mfe
+	import site
+}
+
+https://localhost:8444 {
+	root * lab1/sites/mono
+	import site
+}

@@ -1,0 +1,197 @@
+{
+  "when": "2026-12-18T08:47:30.153Z",
+  "spki": [
+    "TA+1j7O+ox7DR2iaNlWDgGaxelyGQ3bB0UiL5W/7izs=",
+    "TA+1j7O+ox7DR2iaNlWDgGaxelyGQ3bB0UiL5W/7izs="
+  ],
+  "results": [
+    {
+      "site": "mfe",
+      "mode": "h2",
+      "url": "https://localhost:8443/products",
+      "chromium": "159.0.8154.6",
+      "productsVisible": true,
+      "cards": 6,
+      "navProtocol": "h2",
+      "resourceProtocols": {
+        "h2": 11
+      },
+      "resources": [
+        {
+          "name": "/main.a22e7af6be50eb16.js",
+          "protocol": "h2"
+        },
+        {
+          "name": "/styles.5d77219610186367.css",
+          "protocol": "h2"
+        },
+        {
+          "name": "/664.bb241d878b1c167a.js",
+          "protocol": "h2"
+        },
+        {
+          "name": "/167.da02265da6ae1b08.js",
+          "protocol": "h2"
+        },
+        {
+          "name": "/35.b7736bc6a4acb8fd.js",
+          "protocol": "h2"
+        },
+        {
+          "name": "/926.3a63d03e1850ebb2.js",
+          "protocol": "h2"
+        },
+        {
+          "name": "/354.a384e419227cfbac.js",
+          "protocol": "h2"
+        },
+        {
+          "name": "/54.96450e259ade6cc5.js",
+          "protocol": "h2"
+        },
+        {
+          "name": "/products/remoteEntry.js",
+          "protocol": "h2"
+        },
+        {
+          "name": "/products/203.119838f394657723.js",
+          "protocol": "h2"
+        },
+        {
+          "name": "/products/115.b52d298cca287207.js",
+          "protocol": "h2"
+        }
+      ],
+      "consoleErrors": []
+    },
+    {
+      "site": "mfe",
+      "mode": "h3",
+      "url": "https://localhost:8443/products",
+      "chromium": "159.0.8154.6",
+      "productsVisible": true,
+      "cards": 6,
+      "navProtocol": "h3",
+      "resourceProtocols": {
+        "h3": 11
+      },
+      "resources": [
+        {
+          "name": "/main.a22e7af6be50eb16.js",
+          "protocol": "h3"
+        },
+        {
+          "name": "/styles.5d77219610186367.css",
+          "protocol": "h3"
+        },
+        {
+          "name": "/664.bb241d878b1c167a.js",
+          "protocol": "h3"
+        },
+        {
+          "name": "/167.da02265da6ae1b08.js",
+          "protocol": "h3"
+        },
+        {
+          "name": "/35.b7736bc6a4acb8fd.js",
+          "protocol": "h3"
+        },
+        {
+          "name": "/926.3a63d03e1850ebb2.js",
+          "protocol": "h3"
+        },
+        {
+          "name": "/354.a384e419227cfbac.js",
+          "protocol": "h3"
+        },
+        {
+          "name": "/54.96450e259ade6cc5.js",
+          "protocol": "h3"
+        },
+        {
+          "name": "/products/remoteEntry.js",
+          "protocol": "h3"
+        },
+        {
+          "name": "/products/203.119838f394657723.js",
+          "protocol": "h3"
+        },
+        {
+          "name": "/products/115.b52d298cca287207.js",
+          "protocol": "h3"
+        }
+      ],
+      "consoleErrors": []
+    },
+    {
+      "site": "mono",
+      "mode": "h2",
+      "url": "https://localhost:8444/products",
+      "chromium": "159.0.8154.6",
+      "productsVisible": true,
+      "cards": 6,
+      "navProtocol": "h2",
+      "resourceProtocols": {
+        "h2": 5
+      },
+      "resources": [
+        {
+          "name": "/runtime.81851d0cb1b7dbd3.js",
+          "protocol": "h2"
+        },
+        {
+          "name": "/main.85fb64eb526703c0.js",
+          "protocol": "h2"
+        },
+        {
+          "name": "/styles.5d77219610186367.css",
+          "protocol": "h2"
+        },
+        {
+          "name": "/497.1d1c3d87ce1a8f2d.js",
+          "protocol": "h2"
+        },
+        {
+          "name": "/824.3eae6485da1e1aa5.js",
+          "protocol": "h2"
+        }
+      ],
+      "consoleErrors": []
+    },
+    {
+      "site": "mono",
+      "mode": "h3",
+      "url": "https://localhost:8444/products",
+      "chromium": "159.0.8154.6",
+      "productsVisible": true,
+      "cards": 6,
+      "navProtocol": "h3",
+      "resourceProtocols": {
+        "h3": 5
+      },
+      "resources": [
+        {
+          "name": "/runtime.81851d0cb1b7dbd3.js",
+          "protocol": "h3"
+        },
+        {
+          "name": "/main.85fb64eb526703c0.js",
+          "protocol": "h3"
+        },
+        {
+          "name": "/styles.5d77219610186367.css",
+          "protocol": "h3"
+        },
+        {
+          "name": "/497.1d1c3d87ce1a8f2d.js",
+          "protocol": "h3"
+        },
+        {
+          "name": "/824.3eae6485da1e1aa5.js",
+          "protocol": "h3"
+        }
+      ],
+      "consoleErrors": []
+    }
+  ]
+}

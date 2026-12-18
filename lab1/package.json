@@ -1,0 +1,9 @@
+{
+  "name": "lab1-http2-vs-http3",
+  "private": true,
+  "type": "module",
+  "description": "Lab 1: HTTP/2 vs HTTP/3 with Caddy, measured with Playwright Chromium",
+  "devDependencies": {
+    "playwright": "1.65.1"
+  }
+}
