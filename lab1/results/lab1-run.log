@@ -1,0 +1,363 @@
+== Lab 1 matrix 2026-12-18T10:53:57+02:00, RUNS=20, caddy pid 8944
+tcp-segmentation-offload: off
+generic-segmentation-offload: off
+generic-receive-offload: off
+tx-udp-segmentation: off
+
+== block normal (2026-12-18T10:53:57+02:00): tc qdisc show dev lo
+qdisc noqueue 0: root refcnt 2 
+5 packets transmitted, 5 received, 0% packet loss, time 814ms
+rtt min/avg/max/mdev = 0.055/0.163/0.398/0.123 ms
+[normal] SPKI hashes: 2, runs: 20
+[normal] run  1 mfe  h2 ok      nav=h2 products=160ms load=117ms 12 req 226880 B
+[normal] run  1 mfe  h3 ok      nav=h3 products=149ms load=110ms 12 req 226880 B
+[normal] run  1 mono h2 ok      nav=h2 products=101ms load=87ms 6 req 131958 B
+[normal] run  1 mono h3 ok      nav=h3 products=99ms load=85ms 6 req 131958 B
+[normal] run  2 mfe  h3 ok      nav=h3 products=145ms load=109ms 12 req 226880 B
+[normal] run  2 mfe  h2 ok      nav=h2 products=143ms load=108ms 12 req 226880 B
+[normal] run  2 mono h3 ok      nav=h3 products=95ms load=80ms 6 req 131958 B
+[normal] run  2 mono h2 ok      nav=h2 products=124ms load=122ms 6 req 131958 B
+[normal] run  3 mfe  h2 ok      nav=h2 products=137ms load=104ms 12 req 226880 B
+[normal] run  3 mfe  h3 ok      nav=h3 products=143ms load=106ms 12 req 226880 B
+[normal] run  3 mono h2 ok      nav=h2 products=105ms load=90ms 6 req 131958 B
+[normal] run  3 mono h3 ok      nav=h3 products=98ms load=85ms 6 req 131958 B
+[normal] run  4 mfe  h3 ok      nav=h3 products=147ms load=112ms 12 req 226880 B
+[normal] run  4 mfe  h2 ok      nav=h2 products=139ms load=104ms 12 req 226880 B
+[normal] run  4 mono h3 ok      nav=h3 products=99ms load=85ms 6 req 131958 B
+[normal] run  4 mono h2 ok      nav=h2 products=96ms load=83ms 6 req 131958 B
+[normal] run  5 mfe  h2 ok      nav=h2 products=141ms load=105ms 12 req 226880 B
+[normal] run  5 mfe  h3 ok      nav=h3 products=144ms load=107ms 12 req 226880 B
+[normal] run  5 mono h2 ok      nav=h2 products=102ms load=101ms 6 req 131958 B
+[normal] run  5 mono h3 ok      nav=h3 products=96ms load=95ms 6 req 131958 B
+[normal] run  6 mfe  h3 ok      nav=h3 products=141ms load=106ms 12 req 226880 B
+[normal] run  6 mfe  h2 ok      nav=h2 products=157ms load=119ms 12 req 226880 B
+[normal] run  6 mono h3 ok      nav=h3 products=93ms load=92ms 6 req 131958 B
+[normal] run  6 mono h2 ok      nav=h2 products=105ms load=80ms 6 req 131958 B
+[normal] run  7 mfe  h2 ok      nav=h2 products=142ms load=108ms 12 req 226880 B
+[normal] run  7 mfe  h3 ok      nav=h3 products=145ms load=111ms 12 req 226880 B
+[normal] run  7 mono h2 ok      nav=h2 products=95ms load=81ms 6 req 131958 B
+[normal] run  7 mono h3 ok      nav=h3 products=94ms load=82ms 6 req 131958 B
+[normal] run  8 mfe  h3 ok      nav=h3 products=148ms load=109ms 12 req 226880 B
+[normal] run  8 mfe  h2 ok      nav=h2 products=143ms load=107ms 12 req 226880 B
+[normal] run  8 mono h3 ok      nav=h3 products=95ms load=81ms 6 req 131958 B
+[normal] run  8 mono h2 ok      nav=h2 products=98ms load=85ms 6 req 131958 B
+[normal] run  9 mfe  h2 ok      nav=h2 products=153ms load=119ms 12 req 226880 B
+[normal] run  9 mfe  h3 ok      nav=h3 products=141ms load=106ms 12 req 226880 B
+[normal] run  9 mono h2 ok      nav=h2 products=95ms load=82ms 6 req 131958 B
+[normal] run  9 mono h3 ok      nav=h3 products=108ms load=108ms 6 req 131958 B
+[normal] run 10 mfe  h3 ok      nav=h3 products=139ms load=106ms 12 req 226880 B
+[normal] run 10 mfe  h2 ok      nav=h2 products=144ms load=108ms 12 req 226880 B
+[normal] run 10 mono h3 ok      nav=h3 products=95ms load=93ms 6 req 131958 B
+[normal] run 10 mono h2 ok      nav=h2 products=107ms load=83ms 6 req 131958 B
+[normal] run 11 mfe  h2 ok      nav=h2 products=143ms load=107ms 12 req 226880 B
+[normal] run 11 mfe  h3 ok      nav=h3 products=139ms load=105ms 12 req 226880 B
+[normal] run 11 mono h2 ok      nav=h2 products=96ms load=96ms 6 req 131958 B
+[normal] run 11 mono h3 ok      nav=h3 products=96ms load=82ms 6 req 131958 B
+[normal] run 12 mfe  h3 ok      nav=h3 products=173ms load=135ms 12 req 226880 B
+[normal] run 12 mfe  h2 ok      nav=h2 products=183ms load=127ms 12 req 226880 B
+[normal] run 12 mono h3 ok      nav=h3 products=112ms load=89ms 6 req 131958 B
+[normal] run 12 mono h2 ok      nav=h2 products=101ms load=82ms 6 req 131958 B
+[normal] run 13 mfe  h2 ok      nav=h2 products=140ms load=106ms 12 req 226880 B
+[normal] run 13 mfe  h3 ok      nav=h3 products=143ms load=108ms 12 req 226880 B
+[normal] run 13 mono h2 ok      nav=h2 products=114ms load=89ms 6 req 131958 B
+[normal] run 13 mono h3 ok      nav=h3 products=107ms load=84ms 6 req 131958 B
+[normal] run 14 mfe  h3 ok      nav=h3 products=142ms load=108ms 12 req 226880 B
+[normal] run 14 mfe  h2 ok      nav=h2 products=141ms load=108ms 12 req 226880 B
+[normal] run 14 mono h3 ok      nav=h3 products=99ms load=97ms 6 req 131958 B
+[normal] run 14 mono h2 ok      nav=h2 products=91ms load=91ms 6 req 131958 B
+[normal] run 15 mfe  h2 ok      nav=h2 products=145ms load=109ms 12 req 226880 B
+[normal] run 15 mfe  h3 ok      nav=h3 products=149ms load=111ms 12 req 226880 B
+[normal] run 15 mono h2 ok      nav=h2 products=96ms load=79ms 6 req 131958 B
+[normal] run 15 mono h3 ok      nav=h3 products=94ms load=80ms 6 req 131958 B
+[normal] run 16 mfe  h3 ok      nav=h3 products=145ms load=108ms 12 req 226880 B
+[normal] run 16 mfe  h2 ok      nav=h2 products=142ms load=108ms 12 req 226880 B
+[normal] run 16 mono h3 ok      nav=h3 products=98ms load=83ms 6 req 131958 B
+[normal] run 16 mono h2 ok      nav=h2 products=94ms load=81ms 6 req 131958 B
+[normal] run 17 mfe  h2 ok      nav=h2 products=144ms load=105ms 12 req 226880 B
+[normal] run 17 mfe  h3 ok      nav=h3 products=141ms load=105ms 12 req 226880 B
+[normal] run 17 mono h2 ok      nav=h2 products=96ms load=82ms 6 req 131958 B
+[normal] run 17 mono h3 ok      nav=h3 products=111ms load=87ms 6 req 131958 B
+[normal] run 18 mfe  h3 ok      nav=h3 products=151ms load=113ms 12 req 226880 B
+[normal] run 18 mfe  h2 ok      nav=h2 products=140ms load=104ms 12 req 226880 B
+[normal] run 18 mono h3 ok      nav=h3 products=100ms load=86ms 6 req 131958 B
+[normal] run 18 mono h2 ok      nav=h2 products=100ms load=85ms 6 req 131958 B
+[normal] run 19 mfe  h2 ok      nav=h2 products=142ms load=107ms 12 req 226880 B
+[normal] run 19 mfe  h3 ok      nav=h3 products=145ms load=109ms 12 req 226880 B
+[normal] run 19 mono h2 ok      nav=h2 products=120ms load=119ms 6 req 131958 B
+[normal] run 19 mono h3 ok      nav=h3 products=107ms load=84ms 6 req 131958 B
+[normal] run 20 mfe  h3 ok      nav=h3 products=147ms load=112ms 12 req 226880 B
+[normal] run 20 mfe  h2 ok      nav=h2 products=171ms load=131ms 12 req 226880 B
+[normal] run 20 mono h3 ok      nav=h3 products=128ms load=107ms 6 req 131958 B
+[normal] run 20 mono h2 ok      nav=h2 products=96ms load=82ms 6 req 131958 B
+[normal] done: {"mfe h2":{"ok":20,"discard":0,"fail":0},"mfe h3":{"ok":20,"discard":0,"fail":0},"mono h2":{"ok":20,"discard":0,"fail":0},"mono h3":{"ok":20,"discard":0,"fail":0}}
+== block normal took 59 s
+
+== block slow (2026-12-18T10:54:56+02:00): tc qdisc show dev lo
+qdisc netem 8002: root refcnt 2 limit 1000 delay 50ms rate 1600Kbit seed 2339994173582198772
+5 packets transmitted, 5 received, 0% packet loss, time 802ms
+rtt min/avg/max/mdev = 101.314/101.749/101.977/0.238 ms
+[slow] SPKI hashes: 2, runs: 20
+[slow] run  1 mfe  h2 ok      nav=h2 products=2301ms load=2042ms 12 req 226880 B
+[slow] run  1 mfe  h3 ok      nav=h3 products=2058ms load=1793ms 12 req 226880 B
+[slow] run  1 mono h2 ok      nav=h2 products=1494ms load=1470ms 6 req 131958 B
+[slow] run  1 mono h3 ok      nav=h3 products=1331ms load=1316ms 6 req 131958 B
+[slow] run  2 mfe  h3 ok      nav=h3 products=2059ms load=1799ms 12 req 226880 B
+[slow] run  2 mfe  h2 ok      nav=h2 products=2299ms load=2039ms 12 req 226880 B
+[slow] run  2 mono h3 ok      nav=h3 products=1322ms load=1309ms 6 req 131958 B
+[slow] run  2 mono h2 ok      nav=h2 products=1486ms load=1464ms 6 req 131958 B
+[slow] run  3 mfe  h2 ok      nav=h2 products=2254ms load=1992ms 12 req 226880 B
+[slow] run  3 mfe  h3 ok      nav=h3 products=2069ms load=1807ms 12 req 226880 B
+[slow] run  3 mono h2 ok      nav=h2 products=1465ms load=1464ms 6 req 131958 B
+[slow] run  3 mono h3 ok      nav=h3 products=1330ms load=1317ms 6 req 131958 B
+[slow] run  4 mfe  h3 ok      nav=h3 products=2057ms load=1795ms 12 req 226880 B
+[slow] run  4 mfe  h2 ok      nav=h2 products=2305ms load=2044ms 12 req 226880 B
+[slow] run  4 mono h3 ok      nav=h3 products=1324ms load=1322ms 6 req 131958 B
+[slow] run  4 mono h2 ok      nav=h2 products=1481ms load=1459ms 6 req 131958 B
+[slow] run  5 mfe  h2 ok      nav=h2 products=2251ms load=1990ms 12 req 226880 B
+[slow] run  5 mfe  h3 ok      nav=h3 products=2066ms load=1801ms 12 req 226880 B
+[slow] run  5 mono h2 ok      nav=h2 products=1476ms load=1463ms 6 req 131958 B
+[slow] run  5 mono h3 ok      nav=h3 products=1324ms load=1310ms 6 req 131958 B
+[slow] run  6 mfe  h3 ok      nav=h3 products=2066ms load=1801ms 12 req 226880 B
+[slow] run  6 mfe  h2 ok      nav=h2 products=2313ms load=2050ms 12 req 226880 B
+[slow] run  6 mono h3 ok      nav=h3 products=1341ms load=1318ms 6 req 131958 B
+[slow] run  6 mono h2 ok      nav=h2 products=1495ms load=1468ms 6 req 131958 B
+[slow] run  7 mfe  h2 ok      nav=h2 products=2245ms load=1986ms 12 req 226880 B
+[slow] run  7 mfe  h3 ok      nav=h3 products=2058ms load=1796ms 12 req 226880 B
+[slow] run  7 mono h2 ok      nav=h2 products=1480ms load=1466ms 6 req 131958 B
+[slow] run  7 mono h3 ok      nav=h3 products=1320ms load=1307ms 6 req 131958 B
+[slow] run  8 mfe  h3 ok      nav=h3 products=2063ms load=1802ms 12 req 226880 B
+[slow] run  8 mfe  h2 ok      nav=h2 products=2225ms load=1960ms 12 req 226880 B
+[slow] run  8 mono h3 ok      nav=h3 products=1330ms load=1316ms 6 req 131958 B
+[slow] run  8 mono h2 ok      nav=h2 products=1485ms load=1472ms 6 req 131958 B
+[slow] run  9 mfe  h2 ok      nav=h2 products=2222ms load=1959ms 12 req 226880 B
+[slow] run  9 mfe  h3 ok      nav=h3 products=2062ms load=1801ms 12 req 226880 B
+[slow] run  9 mono h2 ok      nav=h2 products=1466ms load=1452ms 6 req 131958 B
+[slow] run  9 mono h3 ok      nav=h3 products=1326ms load=1313ms 6 req 131958 B
+[slow] run 10 mfe  h3 ok      nav=h3 products=2057ms load=1793ms 12 req 226880 B
+[slow] run 10 mfe  h2 ok      nav=h2 products=2260ms load=1996ms 12 req 226880 B
+[slow] run 10 mono h3 ok      nav=h3 products=1325ms load=1312ms 6 req 131958 B
+[slow] run 10 mono h2 ok      nav=h2 products=1484ms load=1467ms 6 req 131958 B
+[slow] run 11 mfe  h2 ok      nav=h2 products=2242ms load=1985ms 12 req 226880 B
+[slow] run 11 mfe  h3 ok      nav=h3 products=2063ms load=1797ms 12 req 226880 B
+[slow] run 11 mono h2 ok      nav=h2 products=1500ms load=1481ms 6 req 131958 B
+[slow] run 11 mono h3 ok      nav=h3 products=1335ms load=1321ms 6 req 131958 B
+[slow] run 12 mfe  h3 ok      nav=h3 products=2050ms load=1790ms 12 req 226880 B
+[slow] run 12 mfe  h2 ok      nav=h2 products=2317ms load=2051ms 12 req 226880 B
+[slow] run 12 mono h3 ok      nav=h3 products=1329ms load=1313ms 6 req 131958 B
+[slow] run 12 mono h2 ok      nav=h2 products=1462ms load=1448ms 6 req 131958 B
+[slow] run 13 mfe  h2 ok      nav=h2 products=2265ms load=2000ms 12 req 226880 B
+[slow] run 13 mfe  h3 ok      nav=h3 products=2051ms load=1790ms 12 req 226880 B
+[slow] run 13 mono h2 ok      nav=h2 products=1481ms load=1465ms 6 req 131958 B
+[slow] run 13 mono h3 ok      nav=h3 products=1326ms load=1312ms 6 req 131958 B
+[slow] run 14 mfe  h3 ok      nav=h3 products=2056ms load=1796ms 12 req 226880 B
+[slow] run 14 mfe  h2 ok      nav=h2 products=2300ms load=2043ms 12 req 226880 B
+[slow] run 14 mono h3 ok      nav=h3 products=1328ms load=1327ms 6 req 131958 B
+[slow] run 14 mono h2 ok      nav=h2 products=1472ms load=1458ms 6 req 131958 B
+[slow] run 15 mfe  h2 ok      nav=h2 products=2249ms load=1989ms 12 req 226880 B
+[slow] run 15 mfe  h3 ok      nav=h3 products=2060ms load=1799ms 12 req 226880 B
+[slow] run 15 mono h2 ok      nav=h2 products=1477ms load=1477ms 6 req 131958 B
+[slow] run 15 mono h3 ok      nav=h3 products=1321ms load=1320ms 6 req 131958 B
+[slow] run 16 mfe  h3 ok      nav=h3 products=2070ms load=1806ms 12 req 226880 B
+[slow] run 16 mfe  h2 ok      nav=h2 products=2307ms load=2050ms 12 req 226880 B
+[slow] run 16 mono h3 ok      nav=h3 products=1330ms load=1328ms 6 req 131958 B
+[slow] run 16 mono h2 ok      nav=h2 products=1478ms load=1478ms 6 req 131958 B
+[slow] run 17 mfe  h2 ok      nav=h2 products=2302ms load=2039ms 12 req 226880 B
+[slow] run 17 mfe  h3 ok      nav=h3 products=2064ms load=1799ms 12 req 226880 B
+[slow] run 17 mono h2 ok      nav=h2 products=1480ms load=1466ms 6 req 131958 B
+[slow] run 17 mono h3 ok      nav=h3 products=1328ms load=1326ms 6 req 131958 B
+[slow] run 18 mfe  h3 ok      nav=h3 products=2058ms load=1792ms 12 req 226880 B
+[slow] run 18 mfe  h2 ok      nav=h2 products=2308ms load=2045ms 12 req 226880 B
+[slow] run 18 mono h3 ok      nav=h3 products=1325ms load=1313ms 6 req 131958 B
+[slow] run 18 mono h2 ok      nav=h2 products=1463ms load=1450ms 6 req 131958 B
+[slow] run 19 mfe  h2 ok      nav=h2 products=2251ms load=1989ms 12 req 226880 B
+[slow] run 19 mfe  h3 ok      nav=h3 products=2089ms load=1809ms 12 req 226880 B
+[slow] run 19 mono h2 ok      nav=h2 products=1479ms load=1465ms 6 req 131958 B
+[slow] run 19 mono h3 ok      nav=h3 products=1322ms load=1307ms 6 req 131958 B
+[slow] run 20 mfe  h3 ok      nav=h3 products=2061ms load=1798ms 12 req 226880 B
+[slow] run 20 mfe  h2 ok      nav=h2 products=2253ms load=1991ms 12 req 226880 B
+[slow] run 20 mono h3 ok      nav=h3 products=1330ms load=1328ms 6 req 131958 B
+[slow] run 20 mono h2 ok      nav=h2 products=1465ms load=1450ms 6 req 131958 B
+[slow] done: {"mfe h2":{"ok":20,"discard":0,"fail":0},"mfe h3":{"ok":20,"discard":0,"fail":0},"mono h2":{"ok":20,"discard":0,"fail":0},"mono h3":{"ok":20,"discard":0,"fail":0}}
+== block slow took 192 s
+
+== block lossy (2026-12-18T10:58:09+02:00): tc qdisc show dev lo
+qdisc netem 8003: root refcnt 2 limit 1000 delay 50ms loss 2% seed 11323565480829430473
+5 packets transmitted, 5 received, 0% packet loss, time 803ms
+rtt min/avg/max/mdev = 100.337/100.636/101.044/0.275 ms
+[lossy] SPKI hashes: 2, runs: 20
+[lossy] run  1 mfe  h2 ok      nav=h2 products=1234ms load=1010ms 12 req 226880 B
+[lossy] run  1 mfe  h3 ok      nav=h3 products=1224ms load=996ms 12 req 226880 B
+[lossy] run  1 mono h2 ok      nav=h2 products=1293ms load=1280ms 6 req 131958 B
+[lossy] run  1 mono h3 ok      nav=h3 products=737ms load=737ms 6 req 131958 B
+[lossy] run  2 mfe  h3 ok      nav=h3 products=1207ms load=983ms 12 req 226880 B
+[lossy] run  2 mfe  h2 ok      nav=h2 products=1127ms load=901ms 12 req 226880 B
+[lossy] run  2 mono h3 ok      nav=h3 products=1026ms load=1024ms 6 req 131958 B
+[lossy] run  2 mono h2 ok      nav=h2 products=1798ms load=1774ms 6 req 131958 B
+[lossy] run  3 mfe  h2 ok      nav=h2 products=1318ms load=992ms 12 req 226880 B
+[lossy] run  3 mfe  h3 ok      nav=h3 products=1303ms load=1072ms 12 req 226880 B
+[lossy] run  3 mono h2 ok      nav=h2 products=898ms load=876ms 6 req 131958 B
+[lossy] run  3 mono h3 ok      nav=h3 products=968ms load=946ms 6 req 131958 B
+[lossy] run  4 mfe  h3 ok      nav=h3 products=1616ms load=1384ms 12 req 226880 B
+[lossy] run  4 mfe  h2 ok      nav=h2 products=2853ms load=2313ms 12 req 226880 B
+[lossy] run  4 mono h3 ok      nav=h3 products=1487ms load=1474ms 6 req 131958 B
+[lossy] run  4 mono h2 ok      nav=h2 products=885ms load=885ms 6 req 131958 B
+[lossy] run  5 mfe  h2 ok      nav=h2 products=1225ms load=1001ms 12 req 226880 B
+[lossy] run  5 mfe  h3 ok      nav=h3 products=2219ms load=1990ms 12 req 226880 B
+[lossy] run  5 mono h2 ok      nav=h2 products=893ms load=870ms 6 req 131958 B
+[lossy] run  5 mono h3 ok      nav=h3 products=1218ms load=1198ms 6 req 131958 B
+[lossy] run  6 mfe  h3 ok      nav=h3 products=1324ms load=1099ms 12 req 226880 B
+[lossy] run  6 mfe  h2 ok      nav=h2 products=1228ms load=897ms 12 req 226880 B
+[lossy] run  6 mono h3 ok      nav=h3 products=769ms load=750ms 6 req 131958 B
+[lossy] run  6 mono h2 ok      nav=h2 products=889ms load=886ms 6 req 131958 B
+[lossy] run  7 mfe  h2 ok      nav=h2 products=1230ms load=1002ms 12 req 226880 B
+[lossy] run  7 mfe  h3 ok      nav=h3 products=2588ms load=2364ms 12 req 226880 B
+[lossy] run  7 mono h2 ok      nav=h2 products=893ms load=891ms 6 req 131958 B
+[lossy] run  7 mono h3 ok      nav=h3 products=818ms load=816ms 6 req 131958 B
+[lossy] run  8 mfe  h3 ok      nav=h3 products=1592ms load=1369ms 12 req 226880 B
+[lossy] run  8 mfe  h2 ok      nav=h2 products=1786ms load=1463ms 12 req 226880 B
+[lossy] run  8 mono h3 ok      nav=h3 products=900ms load=888ms 6 req 131958 B
+[lossy] run  8 mono h2 ok      nav=h2 products=885ms load=885ms 6 req 131958 B
+[lossy] run  9 mfe  h2 ok      nav=h2 products=3251ms load=2607ms 12 req 226880 B
+[lossy] run  9 mfe  h3 ok      nav=h3 products=1145ms load=919ms 12 req 226880 B
+[lossy] run  9 mono h2 ok      nav=h2 products=1394ms load=1372ms 6 req 131958 B
+[lossy] run  9 mono h3 ok      nav=h3 products=947ms load=934ms 6 req 131958 B
+[lossy] run 10 mfe  h3 ok      nav=h3 products=1257ms load=923ms 12 req 226880 B
+[lossy] run 10 mfe  h2 ok      nav=h2 products=1320ms load=1094ms 12 req 226880 B
+[lossy] run 10 mono h3 ok      nav=h3 products=1035ms load=1022ms 6 req 131958 B
+[lossy] run 10 mono h2 ok      nav=h2 products=1317ms load=1304ms 6 req 131958 B
+[lossy] run 11 mfe  h2 ok      nav=h2 products=1321ms load=1092ms 12 req 226880 B
+[lossy] run 11 mfe  h3 ok      nav=h3 products=1514ms load=1287ms 12 req 226880 B
+[lossy] run 11 mono h2 ok      nav=h2 products=1286ms load=1272ms 6 req 131958 B
+[lossy] run 11 mono h3 ok      nav=h3 products=818ms load=802ms 6 req 131958 B
+[lossy] run 12 mfe  h3 ok      nav=h3 products=1996ms load=1771ms 12 req 226880 B
+[lossy] run 12 mfe  h2 ok      nav=h2 products=1147ms load=918ms 12 req 226880 B
+[lossy] run 12 mono h3 ok      nav=h3 products=1073ms load=1056ms 6 req 131958 B
+[lossy] run 12 mono h2 ok      nav=h2 products=1317ms load=1302ms 6 req 131958 B
+[lossy] run 13 mfe  h2 ok      nav=h2 products=1620ms load=1394ms 12 req 226880 B
+[lossy] run 13 mfe  h3 ok      nav=h3 products=1435ms load=1208ms 12 req 226880 B
+[lossy] run 13 mono h2 ok      nav=h2 products=2105ms load=2105ms 6 req 131958 B
+[lossy] run 13 mono h3 ok      nav=h3 products=849ms load=820ms 6 req 131958 B
+[lossy] run 14 mfe  h3 ok      nav=h3 products=1193ms load=968ms 12 req 226880 B
+[lossy] run 14 mfe  h2 ok      nav=h2 products=1225ms load=1001ms 12 req 226880 B
+[lossy] run 14 mono h3 ok      nav=h3 products=1043ms load=1027ms 6 req 131958 B
+[lossy] run 14 mono h2 ok      nav=h2 products=917ms load=893ms 6 req 131958 B
+[lossy] run 15 mfe  h2 ok      nav=h2 products=1230ms load=1002ms 12 req 226880 B
+[lossy] run 15 mfe  h3 ok      nav=h3 products=1215ms load=988ms 12 req 226880 B
+[lossy] run 15 mono h2 ok      nav=h2 products=982ms load=982ms 6 req 131958 B
+[lossy] run 15 mono h3 ok      nav=h3 products=732ms load=718ms 6 req 131958 B
+[lossy] run 16 mfe  h3 ok      nav=h3 products=1304ms load=1072ms 12 req 226880 B
+[lossy] run 16 mfe  h2 ok      nav=h2 products=1528ms load=1302ms 12 req 226880 B
+[lossy] run 16 mono h3 ok      nav=h3 products=823ms load=821ms 6 req 131958 B
+[lossy] run 16 mono h2 ok      nav=h2 products=1188ms load=1172ms 6 req 131958 B
+[lossy] run 17 mfe  h2 ok      nav=h2 products=2641ms load=2101ms 12 req 226880 B
+[lossy] run 17 mfe  h3 ok      nav=h3 products=1854ms load=1625ms 12 req 226880 B
+[lossy] run 17 mono h2 ok      nav=h2 products=1112ms load=1096ms 6 req 131958 B
+[lossy] run 17 mono h3 ok      nav=h3 products=1001ms load=986ms 6 req 131958 B
+[lossy] run 18 mfe  h3 ok      nav=h3 products=1168ms load=943ms 12 req 226880 B
+[lossy] run 18 mfe  h2 ok      nav=h2 products=3096ms load=2869ms 12 req 226880 B
+[lossy] run 18 mono h3 ok      nav=h3 products=890ms load=875ms 6 req 131958 B
+[lossy] run 18 mono h2 ok      nav=h2 products=1115ms load=1102ms 6 req 131958 B
+[lossy] run 19 mfe  h2 ok      nav=h2 products=1463ms load=1237ms 12 req 226880 B
+[lossy] run 19 mfe  h3 ok      nav=h3 products=1409ms load=1053ms 12 req 226880 B
+[lossy] run 19 mono h2 ok      nav=h2 products=988ms load=987ms 6 req 131958 B
+[lossy] run 19 mono h3 ok      nav=h3 products=899ms load=885ms 6 req 131958 B
+[lossy] run 20 mfe  h3 ok      nav=h3 products=1778ms load=1553ms 12 req 226880 B
+[lossy] run 20 mfe  h2 ok      nav=h2 products=1451ms load=1095ms 12 req 226880 B
+[lossy] run 20 mono h3 ok      nav=h3 products=750ms load=728ms 6 req 131958 B
+[lossy] run 20 mono h2 ok      nav=h2 products=2270ms load=2251ms 6 req 131958 B
+[lossy] done: {"mfe h2":{"ok":20,"discard":0,"fail":0},"mfe h3":{"ok":20,"discard":0,"fail":0},"mono h2":{"ok":20,"discard":0,"fail":0},"mono h3":{"ok":20,"discard":0,"fail":0}}
+== block lossy took 156 s
+
+== block lossy5 (2026-12-18T11:00:46+02:00): tc qdisc show dev lo
+qdisc netem 8004: root refcnt 2 limit 1000 delay 50ms loss 5% seed 12973287885594542430
+5 packets transmitted, 5 received, 0% packet loss, time 804ms
+rtt min/avg/max/mdev = 100.339/100.603/100.841/0.213 ms
+[lossy5] SPKI hashes: 2, runs: 20
+[lossy5] run  1 mfe  h2 ok      nav=h2 products=2664ms load=2337ms 12 req 226880 B
+[lossy5] run  1 mfe  h3 ok      nav=h3 products=1427ms load=1202ms 12 req 226880 B
+[lossy5] run  1 mono h2 ok      nav=h2 products=397ms load=384ms 6 req 131958 B
+[lossy5] run  1 mono h3 ok      nav=h3 products=1135ms load=1134ms 6 req 131958 B
+[lossy5] run  2 mfe  h3 ok      nav=h3 products=2255ms load=1903ms 12 req 226880 B
+[lossy5] run  2 mfe  h2 ok      nav=h2 products=4910ms load=4584ms 12 req 226880 B
+[lossy5] run  2 mono h3 ok      nav=h3 products=1187ms load=1165ms 6 req 131958 B
+[lossy5] run  2 mono h2 ok      nav=h2 products=990ms load=988ms 6 req 131958 B
+[lossy5] run  3 mfe  h2 ok      nav=h2 products=442ms load=407ms 12 req 226880 B
+[lossy5] run  3 mfe  h3 ok      nav=h3 products=1433ms load=904ms 12 req 226880 B
+[lossy5] run  3 mono h2 ok      nav=h2 products=1919ms load=1918ms 6 req 131958 B
+[lossy5] run  3 mono h3 ok      nav=h3 products=1655ms load=1651ms 6 req 131958 B
+[lossy5] run  4 mfe  h3 ok      nav=h3 products=3665ms load=3442ms 12 req 226880 B
+[lossy5] run  4 mfe  h2 ok      nav=h2 products=1996ms load=1428ms 12 req 226880 B
+[lossy5] run  4 mono h3 ok      nav=h3 products=808ms load=794ms 6 req 131958 B
+[lossy5] run  4 mono h2 ok      nav=h2 products=1616ms load=1604ms 6 req 131958 B
+[lossy5] run  5 mfe  h2 ok      nav=h2 products=4319ms load=4089ms 12 req 226880 B
+[lossy5] run  5 mfe  h3 ok      nav=h3 products=2025ms load=1606ms 12 req 226880 B
+[lossy5] run  5 mono h2 ok      nav=h2 products=1640ms load=1626ms 6 req 131958 B
+[lossy5] run  5 mono h3 ok      nav=h3 products=1805ms load=1791ms 6 req 131958 B
+[lossy5] run  6 mfe  h3 ok      nav=h3 products=1323ms load=947ms 12 req 226880 B
+[lossy5] run  6 mfe  h2 ok      nav=h2 products=1750ms load=1397ms 12 req 226880 B
+[lossy5] run  6 mono h3 ok      nav=h3 products=2212ms load=2194ms 6 req 131958 B
+[lossy5] run  6 mono h2 ok      nav=h2 products=1426ms load=1412ms 6 req 131958 B
+[lossy5] run  7 mfe  h2 ok      nav=h2 products=3911ms load=3267ms 12 req 226880 B
+[lossy5] run  7 mfe  h3 ok      nav=h3 products=1514ms load=1136ms 12 req 226880 B
+[lossy5] run  7 mono h2 ok      nav=h2 products=3105ms load=3091ms 6 req 131958 B
+[lossy5] run  7 mono h3 ok      nav=h3 products=1948ms load=1935ms 6 req 131958 B
+[lossy5] run  8 mfe  h3 ok      nav=h3 products=2870ms load=2647ms 12 req 226880 B
+[lossy5] run  8 mfe  h2 ok      nav=h2 products=446ms load=411ms 12 req 226880 B
+[lossy5] run  8 mono h3 ok      nav=h3 products=1135ms load=1133ms 6 req 131958 B
+[lossy5] run  8 mono h2 ok      nav=h2 products=929ms load=916ms 6 req 131958 B
+[lossy5] run  9 mfe  h2 ok      nav=h2 products=1226ms load=1000ms 12 req 226880 B
+[lossy5] run  9 mfe  h3 ok      nav=h3 products=2630ms load=2407ms 12 req 226880 B
+[lossy5] run  9 mono h2 ok      nav=h2 products=1834ms load=1811ms 6 req 131958 B
+[lossy5] run  9 mono h3 ok      nav=h3 products=817ms load=795ms 6 req 131958 B
+[lossy5] run 10 mfe  h3 ok      nav=h3 products=3282ms load=3060ms 12 req 226880 B
+[lossy5] run 10 mfe  h2 ok      nav=h2 products=4478ms load=4155ms 12 req 226880 B
+[lossy5] run 10 mono h3 ok      nav=h3 products=789ms load=775ms 6 req 131958 B
+[lossy5] run 10 mono h2 ok      nav=h2 products=1116ms load=1103ms 6 req 131958 B
+[lossy5] run 11 mfe  h2 ok      nav=h2 products=1353ms load=1130ms 12 req 226880 B
+[lossy5] run 11 mfe  h3 ok      nav=h3 products=2405ms load=2179ms 12 req 226880 B
+[lossy5] run 11 mono h2 ok      nav=h2 products=2956ms load=2943ms 6 req 131958 B
+[lossy5] run 11 mono h3 ok      nav=h3 products=1786ms load=1772ms 6 req 131958 B
+[lossy5] run 12 mfe  h3 ok      nav=h3 products=2552ms load=2326ms 12 req 226880 B
+[lossy5] run 12 mfe  h2 ok      nav=h2 products=2424ms load=2201ms 12 req 226880 B
+[lossy5] run 12 mono h3 ok      nav=h3 products=807ms load=793ms 6 req 131958 B
+[lossy5] run 12 mono h2 ok      nav=h2 products=1217ms load=1204ms 6 req 131958 B
+[lossy5] run 13 mfe  h2 ok      nav=h2 products=4325ms load=3993ms 12 req 226880 B
+[lossy5] run 13 mfe  h3 ok      nav=h3 products=3086ms load=2706ms 12 req 226880 B
+[lossy5] run 13 mono h2 ok      nav=h2 products=1951ms load=1938ms 6 req 131958 B
+[lossy5] run 13 mono h3 ok      nav=h3 products=1001ms load=986ms 6 req 131958 B
+[lossy5] run 14 mfe  h3 ok      nav=h3 products=2746ms load=2523ms 12 req 226880 B
+[lossy5] run 14 mfe  h2 ok      nav=h2 products=3701ms load=3374ms 12 req 226880 B
+[lossy5] run 14 mono h3 ok      nav=h3 products=1389ms load=1373ms 6 req 131958 B
+[lossy5] run 14 mono h2 ok      nav=h2 products=987ms load=973ms 6 req 131958 B
+[lossy5] run 15 mfe  h2 ok      nav=h2 products=3420ms load=3197ms 12 req 226880 B
+[lossy5] run 15 mfe  h3 ok      nav=h3 products=2640ms load=2417ms 12 req 226880 B
+[lossy5] run 15 mono h2 ok      nav=h2 products=890ms load=877ms 6 req 131958 B
+[lossy5] run 15 mono h3 ok      nav=h3 products=1284ms load=1269ms 6 req 131958 B
+[lossy5] run 16 mfe  h3 ok      nav=h3 products=3100ms load=2763ms 12 req 226880 B
+[lossy5] run 16 mfe  h2 ok      nav=h2 products=3930ms load=3606ms 12 req 226880 B
+[lossy5] run 16 mono h3 ok      nav=h3 products=899ms load=885ms 6 req 131958 B
+[lossy5] run 16 mono h2 ok      nav=h2 products=985ms load=971ms 6 req 131958 B
+[lossy5] run 17 mfe  h2 ok      nav=h2 products=3914ms load=3555ms 12 req 226880 B
+[lossy5] run 17 mfe  h3 ok      nav=h3 products=3292ms load=2931ms 12 req 226880 B
+[lossy5] run 17 mono h2 ok      nav=h2 products=400ms load=386ms 6 req 131958 B
+[lossy5] run 17 mono h3 ok      nav=h3 products=1619ms load=1618ms 6 req 131958 B
+[lossy5] run 18 mfe  h3 ok      nav=h3 products=2488ms load=2264ms 12 req 226880 B
+[lossy5] run 18 mfe  h2 ok      nav=h2 products=1726ms load=1363ms 12 req 226880 B
+[lossy5] run 18 mono h3 ok      nav=h3 products=1868ms load=1840ms 6 req 131958 B
+[lossy5] run 18 mono h2 ok      nav=h2 products=1090ms load=1089ms 6 req 131958 B
+[lossy5] run 19 mfe  h2 ok      nav=h2 products=1535ms load=1305ms 12 req 226880 B
+[lossy5] run 19 mfe  h3 ok      nav=h3 products=2836ms load=2505ms 12 req 226880 B
+[lossy5] run 19 mono h2 ok      nav=h2 products=3385ms load=3370ms 6 req 131958 B
+[lossy5] run 19 mono h3 ok      nav=h3 products=892ms load=870ms 6 req 131958 B
+[lossy5] run 20 mfe  h3 ok      nav=h3 products=2612ms load=2272ms 12 req 226880 B
+[lossy5] run 20 mfe  h2 ok      nav=h2 products=451ms load=414ms 12 req 226880 B
+[lossy5] run 20 mono h3 ok      nav=h3 products=1245ms load=1221ms 6 req 131958 B
+[lossy5] run 20 mono h2 ok      nav=h2 products=3041ms load=3025ms 6 req 131958 B
+[lossy5] done: {"mfe h2":{"ok":20,"discard":0,"fail":0},"mfe h3":{"ok":20,"discard":0,"fail":0},"mono h2":{"ok":20,"discard":0,"fail":0},"mono h3":{"ok":20,"discard":0,"fail":0}}
+== block lossy5 took 210 s
+wrote lab1/results/lab1-summary.md
+== total run time 620 s
+== cleanup
+tc qdisc show dev lo:
+qdisc noqueue 0: root refcnt 2 
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000
