@@ -10,7 +10,7 @@ Each lab isolates one concept from the course, builds it on the same small shop 
 | 8 | Timeouts, retries and fallback | [`lab8/`](lab8/) | done |
 | 5 | Serverless API (cold vs warm start) | [`lab5/`](lab5/) | done |
 | 3 | CDN and edge vs a single server | [`lab3/`](lab3/) | done · [report](https://docs.google.com/document/d/1lqzxBggD1qk5_n-iQLqviXXWLbVIk46PmfMHhhhGvqQ/edit) |
-| 1 | HTTP/2 vs HTTP/3 | `lab1/` | next |
+| 1 | HTTP/2 vs HTTP/3 | [`lab1/`](lab1/) | done · [report](https://docs.google.com/document/d/1oxYSHWPHklH7N2-ot6S-yGf77U5S_bWcOeHNttMRt1o/edit) |
 
 Research repository: [uxbyissa/microfrontend-ux-consistency](https://github.com/uxbyissa/microfrontend-ux-consistency).
 Live demo of the research experiment: <https://uxbyissa.github.io/mfe-ux-lab/>.
